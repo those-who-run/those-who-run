@@ -55,7 +55,7 @@ jobs:
           show-openssf-scorecard: true
           comment-summary-in-pr: never
       # uv installs the Python in .python-version and the packages in uv.lock.
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "0.11.23"
           enable-cache: true
@@ -76,7 +76,7 @@ jobs:
         run: .venv/bin/python scripts/test_guard.py "$BASE" "$HEAD" --pr "$PR"
       # Node and the Playwright browser for make web-check (ADR 0003 point 5): the
       # Node in web/.node-version, the browser cached by Playwright's version.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: web/.node-version
           cache: npm

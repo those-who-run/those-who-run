@@ -39,7 +39,7 @@ dev = [
   # make workflow-lint: exact, so a new audit arrives as a Dependabot PR, not as a red CI.
   "zizmor==1.33.1",
   "actionlint-py==1.7.12.25",
-  "shellcheck-py==0.11.0.1",  # actionlint checks run: steps with it, the same locally as in CI
+  "shellcheck-py==0.12.0.1",  # actionlint checks run: steps with it, the same locally as in CI
 ]
 
 [project.scripts]
